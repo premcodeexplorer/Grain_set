@@ -1,0 +1,9 @@
+*.pth
+*.pt
+__pycache__/
+*.pyc
+.streamlit/
+*.png
+*.jpg
+*.jpeg
+test_torch.py
